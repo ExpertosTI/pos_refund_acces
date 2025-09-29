@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_pos_config_form_refund_code" model="ir.ui.view">
+        <field name="name">pos.config.form.refund.code</field>
+        <field name="model">pos.config</field>
+        <field name="inherit_id" ref="point_of_sale.pos_config_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="after">
+                <group name="refund_access" string="Control de reembolsos">
+                    <field name="refund_authorization_code" password="True"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
